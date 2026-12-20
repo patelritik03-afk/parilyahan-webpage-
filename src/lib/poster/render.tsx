@@ -21,7 +21,7 @@ export async function renderPosterPng(date: string, items: MenuItem[]): Promise<
     .filter((group) => group.category && group.dishes.length > 0);
 
   const label = posterDateLabel(date);
-  const layout = layoutMenu(groups, (text, size, font) => assets.measureFont(text, size, font), menuBox(label.weekend));
+  const layout = layoutMenu(groups, (text, size, font) => assets.measureFont(text, size, font), menuBox());
   if (!layout.fits) console.warn(`Poster for ${date}: menu is very long, text was shrunk to the minimum size`);
 
   const fit: Fit = (text, maxWidth, maxSize, font) => {

@@ -1,9 +1,6 @@
 /* eslint-disable @next/next/no-img-element -- ImageResponse renders plain <img>; next/image does not apply here */
 import type { CSSProperties } from "react";
 import {
-  BADGE,
-  BUCKET_H,
-  CONTENT_TOP,
   CREAM,
   DARK,
   FOOTER_H,
@@ -220,52 +217,6 @@ function PriceCard({
   );
 }
 
-function BucketBanner({ badge, fit }: { badge: string; fit: Fit }) {
-  const textLeft = BADGE + 44;
-  const textW = INNER_W - textLeft - 24;
-  return (
-    <div
-      style={{
-        ...abs(MARGIN, CONTENT_TOP, INNER_W, BUCKET_H),
-        alignItems: "center",
-        background: RED,
-        borderRadius: 24,
-        border: `3px solid ${YELLOW}`,
-        boxSizing: "border-box",
-      }}
-    >
-      <img
-        src={badge}
-        alt=""
-        width={BADGE}
-        height={BADGE}
-        style={{
-          position: "absolute",
-          left: 18,
-          top: (BUCKET_H - BADGE) / 2 - 3,
-          borderRadius: BADGE / 2,
-          border: `5px solid ${YELLOW}`,
-        }}
-      />
-      <div style={{ display: "flex", alignItems: "center", justifyContent: "center", marginLeft: textLeft, width: textW }}>
-        <Star size={26} color={YELLOW} />
-        <div
-          style={{
-            fontSize: fit(TEXT.freeBucket, textW - 90, 46, "extrabolditalic"),
-            fontWeight: 800,
-            fontStyle: "italic",
-            color: YELLOW,
-            margin: "0 16px",
-          }}
-        >
-          {TEXT.freeBucket}
-        </div>
-        <Star size={26} color={YELLOW} />
-      </div>
-    </div>
-  );
-}
-
 function MenuCard({ layout, top }: { layout: MenuLayout; top: number }) {
   const f = layout.fontSize;
   const hs = headSize(f);
@@ -436,7 +387,7 @@ function Footer({ fit }: { fit: Fit }) {
   );
 }
 
-export default function PosterTemplate({ date, layout, logo, hero, bucketBadge, fit }: PosterProps) {
+export default function PosterTemplate({ date, layout, logo, hero, fit }: PosterProps) {
   return (
     <div
       style={{
@@ -459,9 +410,7 @@ export default function PosterTemplate({ date, layout, logo, hero, bucketBadge, 
         <Star />
       </div>
 
-      {date.weekend && <BucketBanner badge={bucketBadge} fit={fit} />}
-
-      <MenuCard layout={layout} top={menuTop(date.weekend)} />
+      <MenuCard layout={layout} top={menuTop()} />
 
       <Footer fit={fit} />
     </div>

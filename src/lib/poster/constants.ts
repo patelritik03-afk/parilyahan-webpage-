@@ -32,13 +32,14 @@ export const MENU_PAD_Y = 24;
 export const MENU_HEADING_H = 54;
 export const MENU_INNER_W = INNER_W - 2 * MENU_BORDER - 2 * MENU_PAD_X;
 
-export function menuTop(weekend: boolean) {
-  return weekend ? CONTENT_TOP + BUCKET_H + BUCKET_GAP : CONTENT_TOP;
+// The weekend "free bucket seafoods" banner was retired, so both days start the menu at the same height.
+export function menuTop() {
+  return CONTENT_TOP;
 }
 
 // Space the menu sections can use, inside the card and below its heading.
-export function menuBox(weekend: boolean) {
-  const cardH = MENU_BOTTOM - menuTop(weekend);
+export function menuBox() {
+  const cardH = MENU_BOTTOM - menuTop();
   return { width: MENU_INNER_W, height: cardH - 2 * MENU_BORDER - 2 * MENU_PAD_Y - MENU_HEADING_H };
 }
 

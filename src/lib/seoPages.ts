@@ -47,10 +47,6 @@ const FAQ = {
     q: "What is on the buffet today?",
     a: "The menu changes every day. Today's full menu, from starters and soup to main course, rice, special dishes, dessert and drinks, is always on our Daily Menu page.",
   },
-  bucket: {
-    q: "What is the free bucket of seafood?",
-    a: "On Friday, Saturday and Sunday the weekend buffet comes with a free bucket of seafood.",
-  },
   parking: {
     q: "Is there parking?",
     a: "Yes, we offer free parking.",
@@ -83,7 +79,7 @@ export const JUMEIRAH_PAGE: SeoPage = {
     {
       heading: "Buffet prices and opening hours",
       paragraphs: [
-        `Monday to Thursday the buffet is AED ${WEEKDAY_PRICE} + taxes per person. Friday to Sunday it is AED ${WEEKEND_PRICE} + taxes per person and includes a free bucket of seafood.`,
+        `Monday to Thursday the buffet is AED ${WEEKDAY_PRICE} + taxes per person. Friday to Sunday it is AED ${WEEKEND_PRICE} + taxes per person.`,
         `We are open every day, ${OPEN_HOURS}, so you can come for a late lunch, an early dinner or anything in between.`,
       ],
     },
@@ -106,16 +102,16 @@ export const JUMEIRAH_PAGE: SeoPage = {
 
 export const WEEKEND_PAGE: SeoPage = {
   slug: "weekend-seafood-buffet-dubai",
-  metaTitle: `Weekend Seafood and Filipino Buffet in Dubai, AED ${WEEKEND_PRICE}`,
-  description: `Friday to Sunday halal certified Filipino buffet with a free bucket of seafood at Parilyahan Sa Kalye, Jumeirah 1, Dubai. AED ${WEEKEND_PRICE} + taxes per person. Open 1 PM to 10 PM.`,
+  metaTitle: `Weekend Filipino Buffet in Dubai, AED ${WEEKEND_PRICE}`,
+  description: `Friday to Sunday halal certified, unlimited Filipino buffet at Parilyahan Sa Kalye, Jumeirah 1, Dubai. AED ${WEEKEND_PRICE} + taxes per person. Open 1 PM to 10 PM.`,
   eyebrow: "Friday to Sunday",
-  h1: "Weekend Seafood & Filipino Buffet in Dubai",
-  intro: `Every Friday, Saturday and Sunday, Parilyahan Sa Kalye serves its full halal certified, unlimited Filipino buffet for AED ${WEEKEND_PRICE} + taxes per person, and every weekend table gets a free bucket of seafood.`,
+  h1: "Weekend Filipino Buffet in Dubai",
+  intro: `Every Friday, Saturday and Sunday, Parilyahan Sa Kalye serves its full halal certified, unlimited Filipino buffet for AED ${WEEKEND_PRICE} + taxes per person.`,
   sections: [
     {
       heading: "What the weekend buffet includes",
       paragraphs: [
-        "The weekend buffet is our regular daily spread of Filipino street food, grilled meats, rice dishes, noodles, soup, salad, special dishes, dessert and drinks, plus a free bucket of seafood.",
+        "The weekend buffet is our regular daily spread of Filipino street food, grilled meats, rice dishes, noodles, soup, salad, special dishes, dessert and drinks.",
         "The dishes change every day, so each weekend is a little different. See the Daily Menu page for what is being served.",
       ],
     },
@@ -123,7 +119,7 @@ export const WEEKEND_PAGE: SeoPage = {
       heading: "Weekend price and timings",
       paragraphs: [
         `Friday to Sunday: AED ${WEEKEND_PRICE} + taxes per person. Open ${OPEN_HOURS}.`,
-        `Monday to Thursday the same buffet is AED ${WEEKDAY_PRICE} + taxes per person, without the free seafood bucket.`,
+        `Monday to Thursday the same buffet is AED ${WEEKDAY_PRICE} + taxes per person.`,
       ],
     },
     {
@@ -134,7 +130,7 @@ export const WEEKEND_PAGE: SeoPage = {
       ],
     },
   ],
-  faqs: [FAQ.bucket, FAQ.price, FAQ.tax, FAQ.halal, FAQ.hours, FAQ.book, FAQ.group],
+  faqs: [FAQ.price, FAQ.tax, FAQ.halal, FAQ.hours, FAQ.book, FAQ.group],
 };
 
 export const FAQ_PAGE: SeoPage = {
@@ -155,7 +151,6 @@ export const FAQ_PAGE: SeoPage = {
     FAQ.parking,
     FAQ.book,
     FAQ.menu,
-    FAQ.bucket,
     FAQ.group,
     {
       q: "What kind of food do you serve?",

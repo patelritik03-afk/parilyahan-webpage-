@@ -14,7 +14,6 @@ export default function ReservationInfo() {
   return (
     <div className="mb-8 rounded-2xl border border-border bg-surface p-4 text-sm leading-relaxed">
       <p className="font-semibold">{prices}</p>
-      <p className="mt-1 text-foreground/80">{t("reservation.infoBucket")}</p>
       <p className="mt-1 text-foreground/80">{t("reservation.infoDetails")}</p>
       <a
         href={whatsapp}

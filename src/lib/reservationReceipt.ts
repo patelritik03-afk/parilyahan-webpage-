@@ -160,7 +160,7 @@ export async function buildReservationReceipt(data: ReceiptData) {
 
   section("The buffet", [
     `Monday to Thursday: AED ${WEEKDAY_PRICE} + taxes per person`,
-    `Friday to Sunday: AED ${WEEKEND_PRICE} + taxes per person, with a free bucket of seafood`,
+    `Friday to Sunday: AED ${WEEKEND_PRICE} + taxes per person`,
     `Open daily ${OPEN_HOURS}  |  Halal certified  |  Free parking`,
   ]);
   section("Find us", ADDRESS_LINES.slice(1).concat(`Call or WhatsApp: ${PHONE_DISPLAY}`));
