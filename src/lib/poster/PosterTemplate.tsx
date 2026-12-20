@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element -- ImageResponse renders plain <img>; next/image does not apply here */
 import type { CSSProperties } from "react";
 import {
+  CONTENT_TOP,
   CREAM,
   DARK,
   FOOTER_H,
@@ -29,7 +30,6 @@ import {
   VAT_H,
   VAT_TOP,
   YELLOW,
-  menuTop,
 } from "./constants";
 import {
   COLUMN_GAP,
@@ -53,7 +53,6 @@ export type PosterProps = {
   layout: MenuLayout;
   logo: string;
   hero: string;
-  bucketBadge: string;
   fit: Fit;
 };
 
@@ -410,7 +409,7 @@ export default function PosterTemplate({ date, layout, logo, hero, fit }: Poster
         <Star />
       </div>
 
-      <MenuCard layout={layout} top={menuTop()} />
+      <MenuCard layout={layout} top={CONTENT_TOP} />
 
       <Footer fit={fit} />
     </div>

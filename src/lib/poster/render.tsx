@@ -36,7 +36,6 @@ export async function renderPosterPng(date: string, items: MenuItem[]): Promise<
         layout={layout}
         logo={assets.logo}
         hero={label.weekend ? assets.heroWeekend : assets.heroWeekday}
-        bucketBadge={assets.bucketBadge}
         fit={fit}
       />
     ),

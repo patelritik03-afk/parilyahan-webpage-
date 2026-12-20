@@ -19,11 +19,6 @@ export const VAT_TOP = PRICE_TOP + PRICE_H + 12;
 export const VAT_H = 30;
 export const CONTENT_TOP = VAT_TOP + VAT_H + 12;
 
-// Weekend-only "free bucket seafoods" banner.
-export const BUCKET_H = 90;
-export const BUCKET_GAP = 18;
-export const BADGE = 112;
-
 export const FOOTER_H = 160;
 export const MENU_BOTTOM = POSTER_H - FOOTER_H - 24;
 export const MENU_BORDER = 2;
@@ -32,14 +27,9 @@ export const MENU_PAD_Y = 24;
 export const MENU_HEADING_H = 54;
 export const MENU_INNER_W = INNER_W - 2 * MENU_BORDER - 2 * MENU_PAD_X;
 
-// The weekend "free bucket seafoods" banner was retired, so both days start the menu at the same height.
-export function menuTop() {
-  return CONTENT_TOP;
-}
-
 // Space the menu sections can use, inside the card and below its heading.
 export function menuBox() {
-  const cardH = MENU_BOTTOM - menuTop();
+  const cardH = MENU_BOTTOM - CONTENT_TOP;
   return { width: MENU_INNER_W, height: cardH - 2 * MENU_BORDER - 2 * MENU_PAD_Y - MENU_HEADING_H };
 }
 
@@ -57,7 +47,6 @@ export const POSTER_TEXT = {
   weekday: { price: "39", days: "MONDAY - THURSDAY", hours: "1:00PM - 10:00PM", label: "WEEKDAYS" },
   weekend: { price: "59", days: "FRIDAY - SUNDAY", hours: "1:00PM - 10:00PM", label: "WEEKENDS" },
   vat: "*Prices are subject to an additional 5% VAT & TAX*",
-  freeBucket: "FREE BUCKET SEAFOODS",
   callLabel: "CALL US FOR RESERVATION",
   phones: "056 3641 028 / (04) 352 1855",
   addressLine1: "Ibis Styles Hotel, Al Mina Road",

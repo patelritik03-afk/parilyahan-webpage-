@@ -10,9 +10,8 @@ const src = (name) => path.join(root, "scripts/poster-source", name);
 
 const HERO_W = 1080;
 const HERO_H = 640;
-const BADGE = 168;
 
-// Weekdays: street-food barbecue skewers. Weekends: crab from the seafood bucket.
+// Weekdays: street-food barbecue skewers. Weekends: crab in sauce.
 await sharp(src("bbq-skewers.jpg"))
   .resize(HERO_W, HERO_H, { fit: "cover", position: "centre" })
   .modulate({ saturation: 1.08 })
@@ -24,12 +23,6 @@ await sharp(src("crab-bucket-sauce.jpg"))
   .modulate({ saturation: 1.08 })
   .jpeg({ quality: 84, mozjpeg: true })
   .toFile(path.join(out, "hero-weekend.jpg"));
-
-// Round picture on the "free bucket seafoods" banner.
-await sharp(src("seafood-buckets.jpg"))
-  .resize(BADGE, BADGE, { fit: "cover", position: "attention" })
-  .jpeg({ quality: 86, mozjpeg: true })
-  .toFile(path.join(out, "bucket-badge.jpg"));
 
 // The site logo already has light lettering, which suits the dark top of the photo.
 await sharp(path.join(root, "public/brand/logo.png"))
